@@ -1,15 +1,14 @@
-labels: [Repositories]
+title: "<Your question, feedback, or bug report about GitHub repositories>"
+labels: [Repositories, source:ui]
 body:
 - type: dropdown
   attributes:
-    label: Select Topic Area
+    label: "🏷️ Discussion Type"
     description: What would you like to discuss?
     options:
-      - "Question"
-      - "Product Feedback"
       - "Bug"
-      - "Show & Tell"
-      - "General"
+      - "Product Feedback"
+      - "Question"
   validations:
     required: true
 - type: textarea

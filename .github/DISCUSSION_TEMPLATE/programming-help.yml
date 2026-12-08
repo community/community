@@ -1,8 +1,19 @@
-labels: [Programming Help]
+title: "<Your programming question, project feedback request, or discussion topic>"
+labels: [Programming Help, source:ui]
 body:
 - type: markdown
   attributes:
     value: Start your discussion!
+  validations:
+    required: true
+- type: dropdown
+  attributes:
+    label: "🏷️ Discussion Type"
+    description: What would you like to discuss?
+    options:
+      - Bug
+      - Product Feedback
+      - Question
   validations:
     required: true
 - type: textarea

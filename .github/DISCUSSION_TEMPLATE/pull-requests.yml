@@ -1,15 +1,14 @@
-labels: [Pull Requests]
+title: "<Your question, feedback, or bug report about GitHub Pull Requests>"
+labels: [Pull Requests, source:ui]
 body:
 - type: dropdown
   attributes:
-    label: Select Topic Area
+    label: "🏷️ Discussion Type"
     description: What would you like to discuss?
     options:
-      - "Question"
-      - "Product Feedback"
       - "Bug"
-      - "Show & Tell"
-      - "General"
+      - "Product Feedback"
+      - "Question"
   validations:
     required: true
 - type: textarea
