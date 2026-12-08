@@ -1,0 +1,10 @@
+title: "<Your announcement>"
+labels: [📣 ANNOUNCEMENT, source:ui]
+body:
+- type: textarea
+  id: text
+  attributes:
+    label: Body
+    description: Start your discussion!
+  validations:
+    required: true
