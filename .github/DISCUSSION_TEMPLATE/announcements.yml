@@ -1,4 +1,5 @@
-labels: [:megaphone:Annoucement, source:ui]
+title: "<Your announcement>"
+labels: [📣 ANNOUNCEMENT, source:ui]
 body:
 - type: textarea
   id: text
